@@ -5,6 +5,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Repository only, the module is unchanged: `.claude/settings.json` limits Claude Code sessions in this repository to the Microsoft Learn and Claude Docs connectors (`deniedMcpServers`), so the autonomous coder sessions cannot reach mail, calendars, files, accounting or home automation.
+
 ## [0.7.1] - 2026-11-21
 
 ### Changed
